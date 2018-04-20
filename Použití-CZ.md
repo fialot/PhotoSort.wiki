@@ -1,4 +1,4 @@
-# Vyberte zdrojové složky
+# 1. Vyberte zdrojové složky
 
 Pomocí tlačítka **Přidat** vyberte jednotlivé složky, ve kterých se nacházejí fotky z různých fotoaparátů. 
 Tyto složky se pak objeví v tabulce pod tlačítkem.
@@ -11,11 +11,11 @@ Může se stát, že se čas jednotlivých fotoaparátů liší. Proto jde pro k
 
 Formát posunu času je následující: _`hh:mm:ss`_.
 
-# Vyberte cílovou složku
+# 2. Vyberte cílovou složku
 
 Pomocí tlačítka v části **Cílová složka** vyberte složku, kam se nakopírují setříděné fotografie.
 
-# Nastavte možnosti třídění
+# 3. Nastavte možnosti třídění
 Program umožňuje následující volby:
 
 ### Zapsat posunutý čas do EXIF
@@ -68,7 +68,7 @@ Možnosti pro nastavení masky jsou následující:
 
 **%s** - Sekunda pořízení
 
-# Spusťte třídění
+# 4. Spusťte třídění
 
 Tlačítkem **Start** zahájíte setřídění fotografií. V textovém poli můžete sledovat průběh třídění (a případné varování a chyby).
 
