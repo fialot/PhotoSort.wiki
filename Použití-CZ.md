@@ -28,9 +28,7 @@ Přepíše se čas vytvoření souboru v souborovém systému podle času z EXIF
 
 ### Před zahájením kopírování vymazat cílovou složku
 
-Před zahájením kopírování vymaže všechny soubory
-***
- z cílové složky (případné složky v cílové složce se mazat nebudou).
+Před zahájením kopírování vymaže všechny soubory z cílové složky (případné složky v cílové složce se mazat nebudou).
 
 ## Nastavte masku názvu pro nové soubory
 
