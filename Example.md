@@ -1,4 +1,4 @@
-# Select source foldesrs
+# 1. Select source folders
 
 You can select source folders by button **Add**. 
 This folders you can view in table under this button.
@@ -11,11 +11,11 @@ It may happen that the time of each camera differs. Therefore, it is for each so
 
 The time shift format is as follows: _`hh:mm:ss`_.
 
-# Select destination folder
+# 2. Select destination folder
 
 Use the button in the **Destination Folder** section to select the folder where the sorted photos are copied.
 
-# Set sorting settings
+# 3. Set sorting settings
 The program allows for the following options:
 
 ### Write shifted time to EXIF
@@ -66,7 +66,7 @@ The mask setting options are as follows:
 
 **%s** - photo seconds
 
-# Start Sorting
+# 4. Start Sorting
 
 You can start sorting by clicking on button **Start**. You can see sorting process in textbox (and warnings & errors).
 
